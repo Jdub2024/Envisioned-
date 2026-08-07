@@ -1,0 +1,6 @@
+{
+  "name": "Digital Envisioned Operator Framework",
+  "description": "High-performance PHP 8.3 cryptographic licensing, tenant management, and webhook engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
